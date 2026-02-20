@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Sayed - Web Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Mohammed Sayed</h1>
+    <p>Professional Web Developer</p>
+    <div class="contact-icons">
+        <a href="https://wa.me/201019741269" target="_blank">WhatsApp: 01019741269</a>
+        <a href="https://www.facebook.com/mohammed.sayed.841500/" target="_blank">Facebook: Mohammed Sayed</a>
+    </div>
+    <button id="theme-toggle">Toggle Theme</button>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>If you have a project or service and want to attract more clients, I will make your website professional, fast, modern, and easy to use on all devices.</p>
+</section>
+
+<section>
+    <h2>Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Company & Service Websites</h3>
+            <ul>
+                <li>Reflect your company identity</li>
+                <li>Attract more clients</li>
+                <li>Responsive and fast</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>E-commerce Stores</h3>
+            <ul>
+                <li>Easy management</li>
+                <li>Automatically accept orders</li>
+                <li>Mobile-friendly</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Modern & Easy-to-use Design</h3>
+            <ul>
+                <li>Attractive interfaces</li>
+                <li>Seamless user experience</li>
+                <li>Continuous support and updates</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Packages</h2>
+    <div class="packages">
+        <div class="card">
+            <h3>Basic</h3>
+            <p>Price: $10</p>
+            <p>Delivery: 3 days</p>
+            <ul>
+                <li>Single page website</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Standard</h3>
+            <p>Price: $20</p>
+            <p>Delivery: 5 days</p>
+            <ul>
+                <li>Complete website</li>
+                <li>Basic SEO</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Premium</h3>
+            <p>Price: $50</p>
+            <p>Delivery: 7 days</p>
+            <ul>
+                <li>Website + E-commerce</li>
+                <li>Support for 30 days</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Mohammed Sayed | Web Developer</p>
+</footer>
+
+<script>
+const toggle = document.getElementById('theme-toggle');
+toggle.addEventListener('click', () => {
+    const root = document.documentElement;
+    if(root.style.getPropertyValue('--bg-color') === '#ffffff') {
+        // Switch to Dark Theme
+        root.style.setProperty('--bg-color', '#000000');
+        root.style.setProperty('--text-color', '#ffffff');
+        root.style.setProperty('--header-color', '#111111');
+        root.style.setProperty('--title-color', '#aaaaaa');
+        root.style.setProperty('--card-bg', '#1a1a1a');
+        root.style.setProperty('--card-shadow', 'rgba(255,255,255,0.1)');
+    } else {
+        // Switch to Light Theme
+        root.style.setProperty('--bg-color', '#ffffff');
+        root.style.setProperty('--text-color', '#333333');
+        root.style.setProperty('--header-color', '#0d6efd');
+        root.style.setProperty('--title-color', '#0d6efd');
+        root.style.setProperty('--card-bg', '#f5f5f5');
+        root.style.setProperty('--card-shadow', 'rgba(0,0,0,0.1)');
+    }
+});
+</script>
+
+</body>
+</html>

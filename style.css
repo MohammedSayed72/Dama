@@ -1,0 +1,125 @@
+/* CSS ثيم قابل للتغيير - مصحح بالكامل */
+:root {
+    --bg-color: #000000;       /* خلفية افتراضية: أسود */
+    --text-color: #ffffff;     /* نصوص */
+    --header-color: #111111;   /* هيدر */
+    --title-color: #aaaaaa;    /* عناوين */
+    --card-bg: #1a1a1a;        /* بطاقات */
+    --card-shadow: rgba(255,255,255,0.1); /* ظل البطاقة */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+header {
+    background-color: var(--header-color);
+    padding: 30px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+    color: var(--title-color);
+}
+
+.contact-icons {
+    margin-top: 15px;
+}
+
+.contact-icons a {
+    color: #aaaaaa;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.contact-icons a:hover {
+    color: #ffffff;
+}
+
+#theme-toggle {
+    margin-top: 15px;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: var(--title-color);
+    color: var(--bg-color);
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+#theme-toggle:hover {
+    opacity: 0.8;
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+h2 {
+    color: var(--title-color);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.services, .packages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px var(--card-shadow);
+    color: var(--text-color);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px var(--card-shadow);
+}
+
+.card ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.card ul li {
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.card ul li::before {
+    content: '🔹';
+    position: absolute;
+    left: 0;
+}
+
+footer {
+    background-color: #111111;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 20px;
+}
